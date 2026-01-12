@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Example to Test Replacer</title>
+  <style>
+    body {
+      width: 300px;
+      padding: 20px;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      margin: 0;
+    }
+    
+    h1 {
+      font-size: 18px;
+      margin: 0 0 15px 0;
+      color: #333;
+    }
+    
+    .info {
+      background: #f0f0f0;
+      padding: 15px;
+      border-radius: 8px;
+      margin-bottom: 15px;
+    }
+    
+    .info p {
+      margin: 0 0 10px 0;
+      font-size: 14px;
+      color: #666;
+      line-height: 1.5;
+    }
+    
+    .info p:last-child {
+      margin-bottom: 0;
+    }
+    
+    .status {
+      display: flex;
+      align-items: center;
+      padding: 10px;
+      background: #e8f5e9;
+      border-radius: 6px;
+      margin-top: 10px;
+    }
+    
+    .status-icon {
+      width: 20px;
+      height: 20px;
+      margin-right: 10px;
+      color: #4caf50;
+    }
+    
+    .status-text {
+      font-size: 14px;
+      color: #2e7d32;
+      font-weight: 500;
+    }
+    
+    .replacement {
+      font-family: 'Courier New', monospace;
+      background: #fff;
+      padding: 8px;
+      border-radius: 4px;
+      border: 1px solid #ddd;
+      margin: 10px 0;
+      font-size: 13px;
+    }
+    
+    .arrow {
+      color: #999;
+      margin: 0 8px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Example to Test Replacer</h1>
+  
+  <div class="info">
+    <p>This extension automatically replaces all instances of the word <strong>"example"</strong> with <strong>"test"</strong> on every web page you visit.</p>
+    
+    <div class="replacement">
+      <span>"example"</span>
+      <span class="arrow">→</span>
+      <span>"test"</span>
+    </div>
+    
+    <p>The replacement works for different cases:</p>
+    <ul style="margin: 10px 0; padding-left: 20px; font-size: 13px; color: #666;">
+      <li>example → test</li>
+      <li>Example → Test</li>
+      <li>EXAMPLE → TEST</li>
+    </ul>
+  </div>
+  
+  <div class="status">
+    <svg class="status-icon" fill="currentColor" viewBox="0 0 20 20">
+      <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+    </svg>
+    <span class="status-text">Extension is active</span>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>
